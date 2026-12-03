@@ -124,7 +124,7 @@ export default function HomePage({ leads, onQuickSearch, onNavigate }) {
         </div>
       </div>
 
-      <h2 className="home-section-title">How BizPulse Works</h2>
+      <h2 className="home-section-title">How Web Gap Works</h2>
       <div className="home-features-grid">
         <div className="feature-card">
           <div className="feature-icon indigo">

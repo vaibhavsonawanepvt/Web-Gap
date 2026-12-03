@@ -48,7 +48,7 @@ export default function Navbar({
           <span className="brand-logo">
             <MapPinIcon size={20} />
           </span>
-          <span>BizPulse</span>
+          <span>Web Gap</span>
           <span className="brand-tag">Leads</span>
         </div>
 

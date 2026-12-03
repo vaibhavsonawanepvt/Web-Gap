@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useCallback } from 'react';
 import Navbar from './components/Navbar';
+import Footer from './components/Footer';
 import HomePage from './pages/HomePage';
 import ExplorerPage from './pages/ExplorerPage';
 import LeadsPage from './pages/LeadsPage';
@@ -191,6 +192,8 @@ export default function App() {
           />
         )}
       </main>
+
+      <Footer onNavigate={navigate} />
 
       {toast && <div className="toast-banner">{toast}</div>}
     </>
