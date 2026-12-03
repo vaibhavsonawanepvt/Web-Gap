@@ -3,24 +3,24 @@
    ========================================================= */
 
 :root {
-  /* Brand & Accent */
-  --primary: #4f46e5;
-  --primary-hover: #4338ca;
-  --primary-soft: rgba(79, 70, 229, 0.1);
-  --primary-border: rgba(79, 70, 229, 0.28);
+  /* Brand & Accent — Royal Blue + Teal + Emerald */
+  --primary: #2563eb;
+  --primary-hover: #1d4ed8;
+  --primary-soft: rgba(37, 99, 235, 0.1);
+  --primary-border: rgba(37, 99, 235, 0.28);
 
-  --secondary: #0ea5e9;
-  --secondary-soft: rgba(14, 165, 233, 0.12);
+  --secondary: #0d9488;
+  --secondary-soft: rgba(13, 148, 136, 0.12);
 
   /* Surfaces — Clean Layered Light Palette */
-  --bg-page: #f1f5f9;
-  --bg-mesh: radial-gradient(at 0% 0%, rgba(79, 70, 229, 0.09) 0px, transparent 50%),
-    radial-gradient(at 100% 0%, rgba(14, 165, 233, 0.08) 0px, transparent 48%),
-    radial-gradient(at 50% 100%, rgba(16, 185, 129, 0.05) 0px, transparent 50%);
-  --bg-nav: rgba(255, 255, 255, 0.88);
+  --bg-page: #f0f4fa;
+  --bg-mesh: radial-gradient(at 0% 0%, rgba(37, 99, 235, 0.1) 0px, transparent 52%),
+    radial-gradient(at 100% 0%, rgba(13, 148, 136, 0.09) 0px, transparent 48%),
+    radial-gradient(at 50% 100%, rgba(16, 185, 129, 0.06) 0px, transparent 52%);
+  --bg-nav: rgba(255, 255, 255, 0.9);
   --bg-card: #ffffff;
   --bg-subtle: #f8fafc;
-  --bg-hover: #eef2ff;
+  --bg-hover: #eff6ff;
   --border-color: #e2e8f0;
   --border-strong: #cbd5e1;
 
@@ -80,16 +80,19 @@
 }
 
 [data-theme='dark'] {
-  --primary: #6366f1;
-  --primary-hover: #818cf8;
-  --primary-soft: rgba(99, 102, 241, 0.18);
-  --primary-border: rgba(99, 102, 241, 0.4);
+  --primary: #3b82f6;
+  --primary-hover: #60a5fa;
+  --primary-soft: rgba(59, 130, 246, 0.18);
+  --primary-border: rgba(59, 130, 246, 0.4);
 
-  --bg-page: #070b14;
-  --bg-mesh: radial-gradient(at 0% 0%, rgba(99, 102, 241, 0.16) 0px, transparent 50%),
-    radial-gradient(at 100% 0%, rgba(14, 165, 233, 0.12) 0px, transparent 48%),
-    radial-gradient(at 50% 100%, rgba(16, 185, 129, 0.08) 0px, transparent 50%);
-  --bg-nav: rgba(15, 23, 42, 0.85);
+  --secondary: #14b8a6;
+  --secondary-soft: rgba(20, 184, 166, 0.16);
+
+  --bg-page: #060a14;
+  --bg-mesh: radial-gradient(at 0% 0%, rgba(37, 99, 235, 0.18) 0px, transparent 52%),
+    radial-gradient(at 100% 0%, rgba(20, 184, 166, 0.14) 0px, transparent 48%),
+    radial-gradient(at 50% 100%, rgba(16, 185, 129, 0.08) 0px, transparent 52%);
+  --bg-nav: rgba(15, 23, 42, 0.88);
   --bg-card: #0f172a;
   --bg-subtle: #1e293b;
   --bg-hover: #1e293b;
@@ -142,9 +145,12 @@ html,
 body {
   margin: 0;
   padding: 0;
+  min-height: 100vh;
   font-family: var(--font-sans);
   background-color: var(--bg-page);
   background-image: var(--bg-mesh);
+  background-repeat: no-repeat;
+  background-size: cover;
   background-attachment: fixed;
   color: var(--text-main);
   line-height: 1.5;

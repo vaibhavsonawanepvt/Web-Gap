@@ -67,14 +67,14 @@
 .nav-link {
   display: inline-flex;
   align-items: center;
-  gap: 7px;
-  padding: 8px 14px;
+  gap: 8px;
+  padding: 9px 16px;
   border-radius: var(--radius-sm);
   font-size: 0.9rem;
   font-weight: 600;
   color: var(--text-secondary);
   background: transparent;
-  border: none;
+  border: 1px solid transparent;
   cursor: pointer;
   transition: all var(--transition);
 }
@@ -87,6 +87,7 @@
 .nav-link.active {
   background: var(--primary-soft);
   color: var(--primary);
+  border-color: var(--primary-border);
 }
 
 .nav-count {

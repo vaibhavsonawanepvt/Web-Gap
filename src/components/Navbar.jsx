@@ -1,24 +1,19 @@
 import React, { useState } from 'react';
 import {
   WebGapLogo,
-  SearchIcon,
-  UsersIcon,
-  BarChartIcon,
-  SettingsIcon,
   SunIcon,
   MoonIcon,
   MenuIcon,
   CloseIcon,
-  SparklesIcon,
 } from './Icons';
 import './Navbar.css';
 
 const NAV_ITEMS = [
-  { id: 'home', label: 'Home', icon: SparklesIcon },
-  { id: 'explorer', label: 'Business Finder', icon: SearchIcon },
-  { id: 'leads', label: 'Leads CRM', icon: UsersIcon, showCount: true },
-  { id: 'analytics', label: 'Analytics', icon: BarChartIcon },
-  { id: 'settings', label: 'API & Settings', icon: SettingsIcon },
+  { id: 'home', label: 'Home' },
+  { id: 'explorer', label: 'Business Finder' },
+  { id: 'leads', label: 'Leads CRM', showCount: true },
+  { id: 'analytics', label: 'Analytics' },
+  { id: 'settings', label: 'API & Settings' },
 ];
 
 export default function Navbar({
@@ -53,23 +48,19 @@ export default function Navbar({
         </div>
 
         <nav className="navbar-links" aria-label="Primary Navigation">
-          {NAV_ITEMS.map((item) => {
-            const Icon = item.icon;
-            return (
-              <button
-                key={item.id}
-                type="button"
-                className={`nav-link ${currentPage === item.id ? 'active' : ''}`}
-                onClick={() => handleNav(item.id)}
-              >
-                <Icon size={16} />
-                <span>{item.label}</span>
-                {item.showCount && leadsCount > 0 && (
-                  <span className="nav-count">{leadsCount}</span>
-                )}
-              </button>
-            );
-          })}
+          {NAV_ITEMS.map((item) => (
+            <button
+              key={item.id}
+              type="button"
+              className={`nav-link ${currentPage === item.id ? 'active' : ''}`}
+              onClick={() => handleNav(item.id)}
+            >
+              <span>{item.label}</span>
+              {item.showCount && leadsCount > 0 && (
+                <span className="nav-count">{leadsCount}</span>
+              )}
+            </button>
+          ))}
         </nav>
 
         <div className="navbar-actions">
@@ -96,25 +87,19 @@ export default function Navbar({
 
       {mobileOpen && (
         <nav className="mobile-drawer" aria-label="Mobile Navigation">
-          {NAV_ITEMS.map((item) => {
-            const Icon = item.icon;
-            return (
-              <button
-                key={item.id}
-                type="button"
-                className={`nav-link ${currentPage === item.id ? 'active' : ''}`}
-                onClick={() => handleNav(item.id)}
-              >
-                <span style={{ display: 'inline-flex', alignItems: 'center', gap: 8 }}>
-                  <Icon size={17} />
-                  {item.label}
-                </span>
-                {item.showCount && leadsCount > 0 && (
-                  <span className="nav-count">{leadsCount}</span>
-                )}
-              </button>
-            );
-          })}
+          {NAV_ITEMS.map((item) => (
+            <button
+              key={item.id}
+              type="button"
+              className={`nav-link ${currentPage === item.id ? 'active' : ''}`}
+              onClick={() => handleNav(item.id)}
+            >
+              <span>{item.label}</span>
+              {item.showCount && leadsCount > 0 && (
+                <span className="nav-count">{leadsCount}</span>
+              )}
+            </button>
+          ))}
         </nav>
       )}
     </header>
