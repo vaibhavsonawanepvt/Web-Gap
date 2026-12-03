@@ -230,17 +230,29 @@
   display: flex;
   align-items: center;
   gap: 7px;
-  padding: 7px 10px;
+  padding: 8px 10px;
   background: var(--bg-subtle);
   border-radius: var(--radius-sm);
   color: var(--text-secondary);
+  font-weight: 500;
   overflow: hidden;
   text-overflow: ellipsis;
 }
 
+.lead-contact-item.phone {
+  background: var(--status-converted-bg);
+  color: var(--status-converted-text);
+  font-weight: 600;
+}
+
+.lead-contact-item.email {
+  background: var(--status-new-bg);
+  color: var(--status-new-text);
+  font-weight: 600;
+}
+
 .lead-contact-item svg {
   flex-shrink: 0;
-  color: var(--primary);
 }
 
 .lead-notes {

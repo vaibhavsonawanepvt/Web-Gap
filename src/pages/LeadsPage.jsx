@@ -250,12 +250,12 @@ export default function LeadsPage({
                 </div>
 
                 <div className="lead-contact-grid">
-                  <div className="lead-contact-item">
+                  <div className={`lead-contact-item ${lead.phone ? 'phone' : ''}`}>
                     <PhoneIcon size={14} />
                     <span>{lead.phone || 'No phone'}</span>
                   </div>
 
-                  <div className="lead-contact-item">
+                  <div className={`lead-contact-item ${lead.email ? 'email' : ''}`}>
                     <MailIcon size={14} />
                     <span>{lead.email || 'No email'}</span>
                   </div>
