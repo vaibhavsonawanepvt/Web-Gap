@@ -17,6 +17,7 @@ import {
   searchBusinesses,
   getDataCompleteness,
   getCategoryColorClass,
+  loadDemoSample,
 } from '../services/businessService';
 import './ExplorerPage.css';
 
@@ -253,7 +254,22 @@ export default function ExplorerPage({
       </div>
 
       {fallbackNote && <div className="fallback-notice">{fallbackNote}</div>}
-      {error && <div className="error-notice">{error}</div>}
+      {error && (
+        <div className="error-notice" style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: 10 }}>
+          <span>{error}</span>
+          <button
+            type="button"
+            className="btn btn-secondary btn-sm"
+            onClick={() => {
+              setError('');
+              setResults(loadDemoSample(location, category));
+              setUsedSource('Demo Sample');
+            }}
+          >
+            Load Demo Sample
+          </button>
+        </div>
+      )}
 
       <div className="color-legend">
         <span style={{ color: 'var(--text-muted)' }}>Color Guide:</span>

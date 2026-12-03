@@ -26,8 +26,8 @@
 
   /* Text */
   --text-main: #0f172a;
-  --text-secondary: #475569;
-  --text-muted: #64748b;
+  --text-secondary: #334155;
+  --text-muted: #475569;
 
   /* Color-Coded Statuses */
   --status-new-bg: #e0f2fe;
@@ -100,8 +100,8 @@
   --border-strong: #334155;
 
   --text-main: #f8fafc;
-  --text-secondary: #cbd5e1;
-  --text-muted: #94a3b8;
+  --text-secondary: #e2e8f0;
+  --text-muted: #cbd5e1;
 
   --status-new-bg: rgba(14, 165, 233, 0.18);
   --status-new-text: #38bdf8;
@@ -181,6 +181,18 @@ input,
 select,
 textarea {
   font-family: inherit;
+  color: var(--text-main);
+}
+
+select option {
+  background-color: var(--bg-card);
+  color: var(--text-main);
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--text-muted);
+  opacity: 0.85;
 }
 
 /* Shared Layout Container */
