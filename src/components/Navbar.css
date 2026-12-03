@@ -6,10 +6,11 @@
   position: sticky;
   top: 0;
   z-index: 100;
-  background: var(--bg-card);
+  background: var(--bg-nav);
   border-bottom: 1px solid var(--border-color);
   box-shadow: var(--shadow-xs);
-  backdrop-filter: blur(10px);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
 }
 
 .navbar-inner {
