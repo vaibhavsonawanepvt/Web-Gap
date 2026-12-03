@@ -183,6 +183,7 @@
 .biz-card {
   background: var(--bg-card);
   border: 1px solid var(--border-color);
+  border-top: 4px solid var(--border-strong);
   border-radius: var(--radius-md);
   padding: 18px;
   box-shadow: var(--shadow-xs);
@@ -192,6 +193,42 @@
   animation: cardPopIn 0.36s cubic-bezier(0.22, 1, 0.36, 1) both;
   transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
 }
+
+.biz-card.level-high { border-top-color: var(--success); }
+.biz-card.level-medium { border-top-color: var(--warning); }
+.biz-card.level-low { border-top-color: var(--text-muted); }
+
+.color-legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  margin-bottom: 16px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.legend-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+}
+
+.legend-dot.green { background: var(--success); }
+.legend-dot.amber { background: var(--warning); }
+.legend-dot.slate { background: var(--text-muted); }
+.legend-dot.blue { background: var(--info); }
 
 .biz-card:hover {
   transform: translateY(-2px);
@@ -282,8 +319,32 @@
   color: var(--text-muted);
 }
 
+.biz-meta-row.has-phone {
+  color: var(--status-converted-text);
+  background: var(--status-converted-bg);
+  padding: 5px 9px;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+}
+
+.biz-meta-row.has-phone svg {
+  color: var(--status-converted-text);
+}
+
+.biz-meta-row.has-email {
+  color: var(--status-new-text);
+  background: var(--status-new-bg);
+  padding: 5px 9px;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+}
+
+.biz-meta-row.has-email svg {
+  color: var(--status-new-text);
+}
+
 .biz-meta-row.has-data svg {
-  color: var(--success);
+  color: var(--primary);
 }
 
 .biz-meta-row.missing {

@@ -157,7 +157,7 @@
 }
 
 .lead-select {
-  padding: 5px 10px;
+  padding: 6px 12px;
   border-radius: var(--radius-full);
   font-size: 0.78rem;
   font-weight: 700;
@@ -166,7 +166,58 @@
   color: var(--text-main);
   cursor: pointer;
   outline: none;
+  transition: all var(--transition);
 }
+
+.lead-select.status-new {
+  background: var(--status-new-bg);
+  color: var(--status-new-text);
+  border-color: var(--status-new-border);
+}
+.lead-select.status-contacted {
+  background: var(--status-contacted-bg);
+  color: var(--status-contacted-text);
+  border-color: var(--status-contacted-border);
+}
+.lead-select.status-qualified {
+  background: var(--status-qualified-bg);
+  color: var(--status-qualified-text);
+  border-color: var(--status-qualified-border);
+}
+.lead-select.status-converted {
+  background: var(--status-converted-bg);
+  color: var(--status-converted-text);
+  border-color: var(--status-converted-border);
+}
+.lead-select.status-lost {
+  background: var(--status-lost-bg);
+  color: var(--status-lost-text);
+  border-color: var(--status-lost-border);
+}
+
+.lead-select.priority-hot {
+  background: var(--hot-bg);
+  color: var(--hot-text);
+}
+.lead-select.priority-warm {
+  background: var(--warm-bg);
+  color: var(--warm-text);
+}
+.lead-select.priority-cold {
+  background: var(--cold-bg);
+  color: var(--cold-text);
+}
+
+.tab-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+.tab-dot.new { background: var(--info); }
+.tab-dot.contacted { background: var(--warning); }
+.tab-dot.qualified { background: #8b5cf6; }
+.tab-dot.converted { background: var(--success); }
+.tab-dot.lost { background: var(--danger); }
 
 .lead-contact-grid {
   display: grid;

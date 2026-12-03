@@ -91,7 +91,7 @@ export default function HomePage({ leads, onQuickSearch, onNavigate }) {
       </div>
 
       <div className="home-kpi-grid">
-        <div className="home-kpi-card">
+        <div className="home-kpi-card kpi-blue">
           <div className="home-kpi-top">
             <span>Total Generated Leads</span>
             <span className="kpi-dot blue" />
@@ -99,7 +99,7 @@ export default function HomePage({ leads, onQuickSearch, onNavigate }) {
           <div className="home-kpi-value">{totalLeads}</div>
         </div>
 
-        <div className="home-kpi-card">
+        <div className="home-kpi-card kpi-green">
           <div className="home-kpi-top">
             <span>Converted Clients</span>
             <span className="kpi-dot green" />
@@ -107,7 +107,7 @@ export default function HomePage({ leads, onQuickSearch, onNavigate }) {
           <div className="home-kpi-value">{convertedCount}</div>
         </div>
 
-        <div className="home-kpi-card">
+        <div className="home-kpi-card kpi-rose">
           <div className="home-kpi-top">
             <span>Hot Priority Leads</span>
             <span className="kpi-dot amber" />
@@ -115,7 +115,7 @@ export default function HomePage({ leads, onQuickSearch, onNavigate }) {
           <div className="home-kpi-value">{hotCount}</div>
         </div>
 
-        <div className="home-kpi-card">
+        <div className="home-kpi-card kpi-indigo">
           <div className="home-kpi-top">
             <span>Verified Contact Info</span>
             <span className="kpi-dot purple" />

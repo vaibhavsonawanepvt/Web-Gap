@@ -255,6 +255,22 @@ export default function ExplorerPage({
       {fallbackNote && <div className="fallback-notice">{fallbackNote}</div>}
       {error && <div className="error-notice">{error}</div>}
 
+      <div className="color-legend">
+        <span style={{ color: 'var(--text-muted)' }}>Color Guide:</span>
+        <span className="legend-item">
+          <span className="legend-dot green" /> Complete (Phone + Email + Web)
+        </span>
+        <span className="legend-item">
+          <span className="legend-dot amber" /> Good (2/3 Contacts)
+        </span>
+        <span className="legend-item">
+          <span className="legend-dot slate" /> Partial (1/3 Contacts)
+        </span>
+        <span className="legend-item">
+          <span className="legend-dot blue" /> Email Verified
+        </span>
+      </div>
+
       {loading ? (
         <div className="empty-state">
           <p>Fetching business profiles for &ldquo;{location}&rdquo;...</p>
@@ -273,7 +289,9 @@ export default function ExplorerPage({
             return (
               <article
                 key={biz.id}
-                className={`biz-card ${isSelected ? 'selected' : ''}`}
+                className={`biz-card level-${completeness.level} ${
+                  isSelected ? 'selected' : ''
+                }`}
               >
                 <div className="biz-card-top">
                   <div className="biz-select-wrap">
@@ -302,7 +320,7 @@ export default function ExplorerPage({
                 <div className="biz-meta-list">
                   <div
                     className={`biz-meta-row ${
-                      biz.phone ? 'has-data' : 'missing'
+                      biz.phone ? 'has-phone' : 'missing'
                     }`}
                   >
                     <PhoneIcon size={15} />
@@ -311,7 +329,7 @@ export default function ExplorerPage({
 
                   <div
                     className={`biz-meta-row ${
-                      biz.email ? 'has-data' : 'missing'
+                      biz.email ? 'has-email' : 'missing'
                     }`}
                   >
                     <MailIcon size={15} />

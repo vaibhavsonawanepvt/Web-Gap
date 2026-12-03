@@ -183,6 +183,7 @@ export default function LeadsPage({
             className={`status-tab ${statusFilter === st ? 'active' : ''}`}
             onClick={() => setStatusFilter(st)}
           >
+            {st !== 'All' && <span className={`tab-dot ${st.toLowerCase()}`} />}
             <span>{st}</span>
             <span className="status-tab-count">{statusCounts[st] || 0}</span>
           </button>
@@ -275,7 +276,7 @@ export default function LeadsPage({
 
                 <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
                   <select
-                    className="lead-select"
+                    className={`lead-select status-${lead.status.toLowerCase()}`}
                     value={lead.status}
                     onChange={(e) =>
                       onUpdateLead(lead.id, { status: e.target.value })
@@ -290,7 +291,7 @@ export default function LeadsPage({
                   </select>
 
                   <select
-                    className="lead-select"
+                    className={`lead-select priority-${lead.priority.toLowerCase()}`}
                     value={lead.priority}
                     onChange={(e) =>
                       onUpdateLead(lead.id, { priority: e.target.value })
