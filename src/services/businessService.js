@@ -50,6 +50,19 @@ export function getDataCompleteness(biz) {
   return { label: 'Partial', level: 'low' };
 }
 
+export function getCategoryColorClass(category = '') {
+  const c = category.toLowerCase();
+  if (c.includes('restaurant') || c.includes('cafe') || c.includes('food')) return 'cat-food';
+  if (c.includes('dentist') || c.includes('clinic') || c.includes('health') || c.includes('pharmacy')) return 'cat-health';
+  if (c.includes('real estate') || c.includes('property')) return 'cat-realty';
+  if (c.includes('salon') || c.includes('spa') || c.includes('beauty')) return 'cat-beauty';
+  if (c.includes('it') || c.includes('digital') || c.includes('tech')) return 'cat-tech';
+  if (c.includes('gym') || c.includes('fitness')) return 'cat-fitness';
+  if (c.includes('auto') || c.includes('motor') || c.includes('car')) return 'cat-auto';
+  if (c.includes('hotel') || c.includes('resort')) return 'cat-hotel';
+  return 'cat-default';
+}
+
 function mapCategoryToOsmFilter(category) {
   switch (category) {
     case 'Restaurants & Cafes':

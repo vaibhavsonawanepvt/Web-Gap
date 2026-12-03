@@ -193,3 +193,61 @@ export const SparklesIcon = ({ size, className }) => (
     <path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z" />
   </svg>
 );
+
+export const TargetIcon = ({ size, className }) => (
+  <svg {...iconProps(size, className)}>
+    <circle cx="12" cy="12" r="10" />
+    <circle cx="12" cy="12" r="6" />
+    <circle cx="12" cy="12" r="2" />
+  </svg>
+);
+
+export const TrendingUpIcon = ({ size, className }) => (
+  <svg {...iconProps(size, className)}>
+    <polyline points="22 7 13.5 15.5 8.5 10.5 2 17" />
+    <polyline points="16 7 22 7 22 13" />
+  </svg>
+);
+
+export const ZapIcon = ({ size, className }) => (
+  <svg {...iconProps(size, className)}>
+    <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+  </svg>
+);
+
+export const ShieldCheckIcon = ({ size, className }) => (
+  <svg {...iconProps(size, className)}>
+    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10" />
+    <path d="m9 12 2 2 4-4" />
+  </svg>
+);
+
+export const WebGapLogo = ({ size = 38 }) => (
+  <svg
+    width={size}
+    height={size}
+    viewBox="0 0 64 64"
+    fill="none"
+    xmlns="http://www.w3.org/2000/svg"
+    aria-hidden="true"
+  >
+    <defs>
+      <linearGradient id="webGapLogoGrad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stopColor="#4F46E5" />
+        <stop offset="55%" stopColor="#0EA5E9" />
+        <stop offset="100%" stopColor="#10B981" />
+      </linearGradient>
+    </defs>
+    <rect width="64" height="64" rx="16" fill="url(#webGapLogoGrad)" />
+    <path
+      d="M32 13C23.163 13 16 20.163 16 29C16 39.5 32 52 32 52C32 52 48 39.5 48 29C48 20.163 40.837 13 32 13Z"
+      fill="white"
+      fillOpacity="0.18"
+      stroke="white"
+      strokeWidth="3.2"
+      strokeLinejoin="round"
+    />
+    <circle cx="32" cy="28" r="6" fill="white" />
+    <path d="M46 13L48 18L53 20L48 22L46 27L44 22L39 20L44 18L46 13Z" fill="#A7F3D0" />
+  </svg>
+);

@@ -16,6 +16,7 @@ import { BUSINESS_CATEGORIES } from '../data/demoBusinesses';
 import {
   searchBusinesses,
   getDataCompleteness,
+  getCategoryColorClass,
 } from '../services/businessService';
 import './ExplorerPage.css';
 
@@ -285,7 +286,9 @@ export default function ExplorerPage({
                     />
                     <div>
                       <h3 className="biz-name">{biz.name}</h3>
-                      <span className="biz-cat">{biz.category}</span>
+                      <span className={`cat-pill ${getCategoryColorClass(biz.category)}`}>
+                        {biz.category}
+                      </span>
                     </div>
                   </div>
 

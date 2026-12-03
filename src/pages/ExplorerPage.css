@@ -41,6 +41,7 @@
   height: 8px;
   border-radius: 50%;
   background: var(--success);
+  animation: pulseGlow 2s infinite;
 }
 
 /* Search Bar */
@@ -188,6 +189,7 @@
   display: flex;
   flex-direction: column;
   gap: 12px;
+  animation: cardPopIn 0.36s cubic-bezier(0.22, 1, 0.36, 1) both;
   transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
 }
 

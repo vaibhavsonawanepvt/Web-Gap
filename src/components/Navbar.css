@@ -34,15 +34,16 @@
   cursor: pointer;
 }
 
-.brand-logo {
-  width: 36px;
-  height: 36px;
-  border-radius: 10px;
-  background: linear-gradient(135deg, var(--primary), var(--secondary));
-  color: #ffffff;
+.brand-logo-wrap {
   display: grid;
   place-items: center;
-  box-shadow: 0 4px 12px rgba(79, 70, 229, 0.3);
+  border-radius: 10px;
+  box-shadow: 0 4px 14px rgba(79, 70, 229, 0.28);
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.navbar-brand:hover .brand-logo-wrap {
+  transform: scale(1.07) rotate(-3deg);
 }
 
 .brand-tag {

@@ -11,6 +11,7 @@ import {
   MessageCircleIcon,
   CloseIcon,
 } from '../components/Icons';
+import { getCategoryColorClass } from '../services/businessService';
 import './LeadsPage.css';
 
 const STATUSES = ['All', 'New', 'Contacted', 'Qualified', 'Converted', 'Lost'];
@@ -229,8 +230,11 @@ export default function LeadsPage({
                 <div className="lead-card-top">
                   <div>
                     <h3 className="lead-title">{lead.name}</h3>
-                    <div className="lead-sub">
-                      {lead.category} • {lead.location}
+                    <div className="lead-sub" style={{ display: 'flex', alignItems: 'center', gap: 6, flexWrap: 'wrap', marginTop: 4 }}>
+                      <span className={`cat-pill ${getCategoryColorClass(lead.category)}`}>
+                        {lead.category}
+                      </span>
+                      <span>• {lead.location}</span>
                     </div>
                   </div>
 

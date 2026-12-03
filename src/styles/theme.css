@@ -174,7 +174,69 @@ textarea {
   margin: 0 auto;
   padding: 24px 20px 64px;
   flex: 1;
+  animation: pageFadeSlide 0.35s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
+
+@keyframes pageFadeSlide {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes cardPopIn {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.45);
+  }
+  50% {
+    box-shadow: 0 0 0 6px rgba(16, 185, 129, 0);
+  }
+}
+
+/* Category Color Coding */
+.cat-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 9px;
+  border-radius: var(--radius-full);
+  font-size: 0.74rem;
+  font-weight: 700;
+}
+
+.cat-food { background: #ffedd5; color: #c2410c; }
+.cat-health { background: #ccfbf1; color: #0f766e; }
+.cat-realty { background: #e0e7ff; color: #4338ca; }
+.cat-beauty { background: #fce7f3; color: #be185d; }
+.cat-tech { background: #e0f2fe; color: #0369a1; }
+.cat-fitness { background: #dcfce7; color: #15803d; }
+.cat-auto { background: #fef3c7; color: #b45309; }
+.cat-hotel { background: #f3e8ff; color: #7e22ce; }
+.cat-default { background: var(--primary-soft); color: var(--primary); }
+
+[data-theme='dark'] .cat-food { background: rgba(249, 115, 22, 0.2); color: #fdba74; }
+[data-theme='dark'] .cat-health { background: rgba(20, 184, 166, 0.2); color: #5eead4; }
+[data-theme='dark'] .cat-realty { background: rgba(99, 102, 241, 0.22); color: #a5b4fc; }
+[data-theme='dark'] .cat-beauty { background: rgba(236, 72, 153, 0.2); color: #f9a8d4; }
+[data-theme='dark'] .cat-tech { background: rgba(14, 165, 233, 0.2); color: #7dd3fc; }
+[data-theme='dark'] .cat-fitness { background: rgba(34, 197, 94, 0.2); color: #86efac; }
+[data-theme='dark'] .cat-auto { background: rgba(245, 158, 11, 0.2); color: #fcd34d; }
+[data-theme='dark'] .cat-hotel { background: rgba(168, 85, 247, 0.22); color: #d8b4fe; }
 
 /* Shared Buttons */
 .btn {
@@ -327,6 +389,13 @@ textarea {
   to {
     opacity: 1;
     transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
   }
 }
 

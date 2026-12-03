@@ -116,6 +116,13 @@
   display: flex;
   flex-direction: column;
   gap: 12px;
+  animation: cardPopIn 0.36s cubic-bezier(0.22, 1, 0.36, 1) both;
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.lead-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
 }
 
 .lead-card.status-new { border-left-color: var(--info); }

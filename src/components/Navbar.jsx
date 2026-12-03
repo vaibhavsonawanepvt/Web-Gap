@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import {
-  MapPinIcon,
+  WebGapLogo,
   SearchIcon,
   UsersIcon,
   BarChartIcon,
@@ -45,11 +45,11 @@ export default function Navbar({
           onClick={() => handleNav('home')}
           onKeyDown={(e) => e.key === 'Enter' && handleNav('home')}
         >
-          <span className="brand-logo">
-            <MapPinIcon size={20} />
+          <span className="brand-logo-wrap">
+            <WebGapLogo size={36} />
           </span>
           <span>Web Gap</span>
-          <span className="brand-tag">Leads</span>
+          <span className="brand-tag">Pro</span>
         </div>
 
         <nav className="navbar-links" aria-label="Primary Navigation">

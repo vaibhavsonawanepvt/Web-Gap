@@ -30,6 +30,13 @@
   border-radius: var(--radius-md);
   padding: 22px;
   box-shadow: var(--shadow-xs);
+  animation: cardPopIn 0.4s cubic-bezier(0.22, 1, 0.36, 1) both;
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.analytics-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
 }
 
 .analytics-card h2 {
